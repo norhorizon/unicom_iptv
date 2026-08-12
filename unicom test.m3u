@@ -1,3 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="CCTV1HD" tvg-name="中央一套高清" catchup="default" catchup-days="7" catchup-source="http://124.90.44.40:6060/010/2/00000001000000060000000000000469/1000.m3u8?virtualDomain=010.tvod_hls.zte.com&programbegin=${(b)yyyyMMddHHmmss}+00&programend=${(e)yyyyMMddHHmmss}+00" group-title="中央电视",中央一套高清
+#EXT-GROUP:央视
+#EXTINF:-1 tvg-id="CCTV1HD" tvg-name="中央一套高清" catchup="append" catchup-days="7" catchup-source="&programbegin=${utc_start}+00&programend=${utc_end}+00" catchup-replace="live_hls.zte.com,tvod_hls.zte.com" group-title="中央电视",中央一套高清
 http://124.90.44.40:6060/010/2/00000001000000060000000000000469/1000.m3u8?virtualDomain=010.live_hls.zte.com
